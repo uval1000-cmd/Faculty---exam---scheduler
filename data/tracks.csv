@@ -6,3 +6,6 @@ track,track_en,track_code,curriculum_url,parent_track
 תעשייה,industrial,83104,https://engineering.biu.ac.il/node/11492,
 חומרים,materials,83109,https://engineering.biu.ac.il/node/11824,
 חשמל ביו-הנדסה,electrical_bioengineering,,https://engineering.biu.ac.il/node/897,חשמל
+מחשבים חומרה,computer_hardware,,https://engineering.biu.ac.il/node/7031,מחשבים
+מחשבים פיזיקה תיכון,computer_physics_hs,,,
+חשמל פיזיקה תיכון,electrical_physics_hs,,,

@@ -5,7 +5,7 @@ track,track_en,track_code,curriculum_url,parent_track
 תוכנה,software,83108,https://engineering.biu.ac.il/node/11826,
 תעשייה,industrial,83104,https://engineering.biu.ac.il/node/11492,
 חומרים,materials,83109,https://engineering.biu.ac.il/node/11824,
-חשמל ביו-הנדסה,electrical_bioengineering,,https://engineering.biu.ac.il/node/897,חשמל
-מחשבים חומרה,computer_hardware,,https://engineering.biu.ac.il/node/7031,מחשבים
-מחשבים פיזיקה תיכון,computer_physics_hs,,,
-חשמל פיזיקה תיכון,electrical_physics_hs,,,
+חשמל ביו-רפואית,electrical_biomedical,83115,https://engineering.biu.ac.il/node/12786,חשמל
+מחשבים חומרה,computer_hardware,83105,https://engineering.biu.ac.il/node/11420,מחשבים
+מחשבים פיזיקה תיכון,computer_physics_hs,83181,https://engineering.biu.ac.il/node/11422,מחשבים
+חשמל פיזיקה תיכון,electrical_physics_hs,83180,https://engineering.biu.ac.il/node/11426,חשמל
